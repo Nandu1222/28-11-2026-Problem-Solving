@@ -1,0 +1,9 @@
+s=input("Enter brackets:")
+while "()" in s or "{}" in s or "[]" in s:
+  s=s.replace("()","")
+  s=s.replace("{}","")
+  s=s.replace("[]","")
+if(len(s)==0):
+  print(True)
+else:
+  print(False)
